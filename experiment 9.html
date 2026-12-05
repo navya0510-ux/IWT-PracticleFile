@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5fa;
+        }
+
+        header {
+            background-color: #183b70;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #24569a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #24569a;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input, textarea {
+            padding: 10px;
+            width: 90%;
+            margin: 8px 0;
+        }
+
+        button:hover {
+            background-color: #183b70;
+        }
+
+        #message {
+            color: green;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #183b70;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to Your Student Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#notices">Notices</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome Student!</h2>
+            <p>Access your academic information and college updates here.</p>
+            <button onclick="alert('Welcome to the Student Portal!')">
+                Get Started
+            </button>
+        </section>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+            <ul>
+                <li>Introduction to Web Technologies</li>
+                <li>Programming in C</li>
+                <li>Mathematics</li>
+                <li>Computer Fundamentals</li>
+            </ul>
+        </section>
+
+        <section id="notices">
+            <h2>Latest Notices</h2>
+            <p>1. College classes are running as scheduled.</p>
+            <p>2. Check the notice board for examination updates.</p>
+        </section>
+
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+
+            <form onsubmit="showMessage(event)">
+                <label for="name">Student Name:</label><br>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+                <br>
+
+                <label for="feedbackText">Your Feedback:</label><br>
+                <textarea id="feedbackText"
+                          placeholder="Write your feedback"
+                          required></textarea>
+                <br>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 College Student Portal</p>
+    </footer>
+
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+
+            document.getElementById("message").innerHTML =
+                "Thank you! Your feedback has been submitted.";
+        }
+    </script>
+
+</body>
+</html>

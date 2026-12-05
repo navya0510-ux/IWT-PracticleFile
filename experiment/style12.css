@@ -1,0 +1,57 @@
+
+/* Universal Styling */
+* {
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #263b70, #527ac5);
+    padding: 80px 20px !important;
+}
+
+/* Section Headings */
+h2 {
+    color: #263b70;
+    margin-bottom: 20px;
+}
+
+/* Course Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #cccccc;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Contact Form */
+.contact-form {
+    max-width: 600px;
+}
+
+/* Footer */
+footer {
+    background-color: #263b70;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero {
+        padding: 50px 15px !important;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
