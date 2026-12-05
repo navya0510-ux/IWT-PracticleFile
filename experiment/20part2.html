@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University - Home</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #003366;
+            color: #ffffff;
+            padding: 15px 30px;
+        }
+        .navbar a { color: #ffffff; text-decoration: none; margin-left: 20px; }
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+        .card {
+            flex: 1 1 300px;
+            max-width: 400px;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <h1>Chitkara University</h1>
+        <nav>
+            <a href="#about">About Us</a>
+            <a href="#courses">Courses</a>
+        </nav>
+    </header>
+
+    <main id="courses" class="card-container">
+        <article class="card">
+            <img src="BUL.webp" alt="ABC College Main Campus Building" width="100%">
+            <h3>Computer Science</h3>
+            <p>B.Tech &amp; M.Tech Programs</p>
+        </article>
+    </main>
+</body>
+</html>
