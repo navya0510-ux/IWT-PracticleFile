@@ -1,0 +1,20 @@
+Aim
+To deploy a tested and optimized static website on GitHub Pages by creating and configuring a GitHub repository and uploading the required website files.
+Theory
+GitHub Pages is a free hosting service provided by GitHub that allows users to publish static websites directly from a GitHub repository. It supports HTML, CSS, and JavaScript files and makes websites accessible through a public URL.
+
+A static website is a website that displays fixed content using HTML, CSS and JavaScript. It does not require server-side processing or a database.
+
+GitHub Repository: A repository is an online storage space used to store, manage and track website files and project changes.
+
+Git: Git is a version control system used to track changes in files and manage project development.
+
+GitHub Pages Deployment: Deployment is the process of publishing website files online so that users can access the website through a web browser.
+
+Before deployment, the website should be tested for broken links, HTML and CSS errors, responsiveness and loading performance. Images and other resources should also be optimized to improve website speed.
+
+The main steps involved in deployment include creating a GitHub repository, uploading HTML, CSS, JavaScript and image files, configuring GitHub Pages through repository settings, selecting the deployment branch and publishing the website.
+
+After successful deployment, GitHub provides a website URL through which the published static website can be accessed.
+
+Thus, GitHub Pages provides a simple and convenient way to host, manage and publish static websites online without requiring a separate web hosting server.

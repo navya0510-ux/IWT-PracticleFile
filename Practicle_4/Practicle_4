@@ -1,0 +1,10 @@
+Aim
+To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+Theory
+HTML provides different elements to organize and display information on a webpage. Lists, tables, and hyperlinks are commonly used to present course details in a structured and user-friendly manner.
+1. Ordered List (<ol>): Used to display items in a numbered sequence.
+2. Unordered List (<ul>): Used to display items with bullet points.
+3. Nested List: A list placed inside another list to show subtopics or related information.
+4. Tables (<table>): Used to display information in rows and columns with the help of <tr>, <th>, and <td> tags.
+5. Hyperlinks (<a>): Used to connect one webpage to another webpage or an external website.
+6. Navigation Links (<nav>): Used to create a navigation menu that helps users move between different sections or pages of a website.

@@ -1,0 +1,20 @@
+1. Aim
+To improve the existing college/student portal webpage by implementing semantic HTML elements, meaningful form labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage user-friendly and accessible to all users.
+2. Theory
+Web accessibility means designing webpages so that people with different abilities can easily access, understand, and navigate them.
+
+The following concepts are used in this experiment:
+
+1. Semantic HTML Elements: Elements such as <header>, <nav>, <main>, <section>, and <footer> provide meaningful structure to a webpage.
+
+2. Meaningful Labels: The <label> element describes the purpose of form controls and helps users understand what information they need to enter.
+
+3. Alternative Text (Alt Text): The alt attribute provides a text description of an image for screen readers and when an image cannot load.
+
+4. Accessible Form Controls: Input fields should have proper labels, suitable input types, required attributes, and clear instructions.
+
+5. Keyboard-Friendly Navigation: Users should be able to navigate the webpage using the keyboard, especially the Tab, Enter, and Space keys.
+
+6. ARIA Attributes: Attributes such as aria-label, aria-live, and aria-describedby provide additional information to assistive technologies.
+
+7. Focus Indicator: The :focus-visible CSS selector highlights the currently selected element during keyboard navigation.

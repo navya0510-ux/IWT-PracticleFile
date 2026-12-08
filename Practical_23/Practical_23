@@ -1,0 +1,29 @@
+Aim:
+
+To perform maintenance of a deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS code, and verifying accessibility and responsive behavior across different screen sizes.
+
+Theory:
+
+Website maintenance is the process of regularly updating, checking, and improving a website to ensure that it works properly, remains secure, and provides a good user experience.
+
+The following activities are performed during website maintenance:
+
+1. Updating Webpage Content: Modify existing text, images, headings, links, and other webpage information to keep the website accurate and up to date.
+
+2. Checking Broken Links: Test all internal and external hyperlinks to identify links that are not working. Correct or replace broken URLs with valid links.
+
+3. HTML Validation: Check the HTML code using an HTML validator to identify errors such as missing tags, incorrect attributes, and improper nesting.
+
+4. CSS Validation: Validate CSS code to detect syntax errors, incorrect properties, and styling issues that may affect the webpage layout.
+
+5. Accessibility Testing: Ensure that the website is accessible to all users by providing alternative text for images, proper heading structures, readable content, and keyboard navigation.
+
+6. Responsive Testing: Test the website on different screen sizes, such as mobile phones, tablets, and desktops, to ensure that the layout adjusts properly.
+
+7. Browser Compatibility: Verify that the website works correctly across different browsers such as Google Chrome, Mozilla Firefox, and Microsoft Edge.
+
+8. Performance Checking: Check image sizes, CSS files, and other resources to improve website loading speed and overall performance.
+
+Conclusion:
+
+Website maintenance helps keep a website updated, error-free, accessible, responsive, and user-friendly. Regular maintenance improves website performance and ensures a smooth browsing experience across different devices and browsers.

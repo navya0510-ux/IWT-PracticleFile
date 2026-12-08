@@ -1,0 +1,45 @@
+1. Aim
+To identify and correct HTML5 and CSS3 errors in a college website using Browser Developer Tools. To fix incorrectly aligned elements, non-working links, and styling issues, and validate the corrected HTML and CSS code to ensure the website functions properly.
+2. Theory
+Browser Developer Tools are built-in browser tools used by web developers to inspect, debug, and test webpages. They help identify HTML, CSS, JavaScript, and layout-related errors.
+
+1. Elements Panel
+
+The Elements Panel is used to inspect and modify the HTML structure of a webpage.
+- Identifies missing or incorrectly written HTML elements.
+- Helps inspect headings, paragraphs, images, links, and forms.
+- Allows developers to check and modify HTML elements temporarily.
+2. Console Panel
+
+The Console Panel displays errors and warning messages related to a webpage.
+- Identifies JavaScript errors.
+- Displays missing resource errors.
+- Helps detect problems that affect webpage functionality.
+3. Styles Panel
+
+The Styles Panel is used to inspect and modify CSS properties.
+- Identifies incorrect CSS properties.
+- Helps fix alignment, spacing, colors, and font issues.
+- Allows developers to test CSS changes.
+4. Network Panel
+
+The Network Panel helps identify loading problems with webpage resources.
+- Checks whether images, CSS files, and other resources are loading.
+- Identifies missing files and incorrect file paths.
+- Helps detect failed network requests.
+5. HTML Validation
+
+HTML validation checks whether the HTML code follows standard HTML5 rules. It helps identify missing tags, incorrect attributes, and structural errors.
+
+6. CSS Validation
+
+CSS validation checks whether the stylesheet follows standard CSS rules. It helps identify invalid properties, incorrect values, and syntax errors.
+
+7. Common Errors and Their Solutions
+Common error	Solution
+Incorrect alignment	Correct CSS margins, padding, and layout properties.
+Broken links	Check and correct the href attribute.
+Missing images	Verify image file paths.
+Invalid HTML tags	Correct the HTML structure.
+CSS syntax errors	Fix missing braces, semicolons, and invalid properties.
+Using Browser Developer Tools and HTML/CSS validators helps improve website performance, appearance, functionality, and reliability.

@@ -1,0 +1,22 @@
+1. Aim
+To design and develop a product/service card layout using HTML5 and CSS3 by implementing margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property to create an attractive and well-organized webpage.
+2. Theory
+CSS (Cascading Style Sheets) is used to control the layout and appearance of HTML elements. The CSS Box Model describes how every HTML element is displayed as a rectangular box.
+
+The CSS Box Model consists of four main components:
+1. Content: The actual text, image, or information displayed inside an element.
+2. Padding: The space between the content and the border.
+3. Border: A boundary surrounding the content and padding.
+4. Margin: The space outside the border that separates elements.
+CSS Properties Used:
+- Margin: Creates space outside an element.
+- Padding: Creates space inside an element.
+- Border: Adds a boundary around an element.
+- Background: Sets the background color of an element.
+- Width: Defines the horizontal size of an element.
+- Height: Defines the vertical size of an element.
+- Box-sizing: Controls how the total width and height of an element are calculated.
+Box-sizing Property:
+- content-box: Width and height apply only to the content.
+- border-box: Width and height include content, padding, and border.
+These properties help create properly spaced, visually attractive, and organized product/service cards.

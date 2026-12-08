@@ -1,0 +1,25 @@
+1. Aim
+To create and design a student profile webpage using CSS element, class, ID, attribute, and combined selectors. To demonstrate CSS 
+specificity and inheritance for applying styles effectively and maintaining a consistent webpage design.
+2. Theory
+CSS (Cascading Style Sheets) is used to style HTML elements and control the appearance of webpages. CSS selectors help developers 
+target specific HTML elements and apply different styling properties.
+
+The following concepts are used in this experiment:
+
+1. Element Selector: Selects HTML elements using their tag names. Example: h1 { color: blue; }
+
+2. Class Selector: Selects elements using the class attribute. It is represented by a dot (.). Example: .profile { background-color: white; }
+
+3. ID Selector: Selects an element using its unique ID. It is represented by a hash (#). Example: #student { color: green; }
+
+4. Attribute Selector: Selects HTML elements based on their attributes. Example: input[type="email"] { border: 2px solid blue; }
+
+5. Combined Selector: Combines two or more selectors to target specific elements. Example: .profile h2 { color: darkblue; }
+
+6. CSS Specificity: Determines which CSS rule is applied when multiple rules target the same element. Generally, ID selectors have higher
+ specificity than class selectors, and class selectors have higher specificity than element selectors.
+
+7. CSS Inheritance: Allows certain CSS properties, such as font family and text color, to pass from parent elements to their child elements.
+
+These CSS concepts help create well-structured, attractive, and consistently styled webpages.

@@ -1,0 +1,43 @@
+Aim
+To enhance the student registration form by implementing HTML5 form validation using attributes such as required, pattern, min, 
+max, minlength, maxlength, type="email", and other appropriate attributes to ensure accurate and valid student information.
+Theory
+HTML5 provides built-in form validation features that help developers check the information entered by users before 
+submitting a form. Form validation ensures that all required fields are completed and the entered data follows the specified rules.
+
+In a student registration portal, validation is important for collecting correct information such as student name, email address,
+ phone number, password, age, and other personal details.
+
+HTML5 provides different validation attributes:
+
+1. Required: The required attribute makes a field compulsory. The form cannot be submitted if the field is empty.
+
+2. Pattern: The pattern attribute specifies a regular expression that the entered data must match. It is used to validate phone numbers,
+ names, and other specific formats.
+
+3. Min: The min attribute specifies the minimum allowed value for numerical or date inputs.
+
+4. Max: The max attribute specifies the maximum allowed value for numerical or date inputs.
+
+5. Minlength: The minlength attribute specifies the minimum number of characters allowed in a text or password field.
+
+6. Maxlength: The maxlength attribute specifies the maximum number of characters allowed in an input field.
+
+7. Email Validation: The type="email" attribute checks whether the entered email address follows a valid email format.
+
+8. Number Validation: The type="number" attribute allows users to enter numerical values and can be combined with min and max 
+to restrict the range.
+
+9. Placeholder: The placeholder attribute displays a short hint inside an input field to guide users.
+
+10. Title: The title attribute provides additional information about the expected input format.
+
+11. Readonly: The readonly attribute prevents users from modifying a field while displaying its value.
+
+12. Disabled: The disabled attribute prevents users from interacting with a particular form field.
+
+HTML5 performs validation automatically through the browser when the user submits the form. If the entered information does not 
+satisfy the validation rules, the browser displays an error message and prevents form submission.
+
+Thus, HTML5 validation attributes make student registration forms more accurate, reliable, user-friendly, and efficient by reducing 
+incorrect data entry.

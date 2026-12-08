@@ -1,0 +1,117 @@
+
+/* Basic Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0ff;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Main Container */
+.container {
+    background-color: white;
+    width: 90%;
+    max-width: 450px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #bbbbbb;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #243b70;
+}
+
+/* Pseudo-element ::after */
+h1::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: orange;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: #666666;
+}
+
+/* Pseudo-element ::before */
+.subtitle::before {
+    content: "★ ";
+    color: orange;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Input Styling */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+/* Pseudo-class :focus */
+input:focus, select:focus {
+    border-color: #243b70;
+    outline: 2px solid #c5d5ff;
+}
+
+/* Pseudo-class :hover */
+button:hover {
+    background-color: #e65c00;
+    transform: scale(1.03);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background-color: #243b70;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Pseudo-class :active */
+button:active {
+    background-color: green;
+    transform: scale(0.98);
+}
+
+/* Pseudo-class :hover for container */
+.container:hover {
+    box-shadow: 0 6px 18px #999999;
+}
+
+/* Footer */
+.footer-text {
+    text-align: center;
+    color: #777777;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Pseudo-element ::after */
+.footer-text::after {
+    content: " ✔";
+    color: green;
+}

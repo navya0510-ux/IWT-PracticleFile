@@ -1,0 +1,48 @@
+1. Aim
+To test and optimize a responsive college event webpage across different web browsers and screen sizes. To identify browser compatibility and responsive design issues and optimize images, CSS files, and media resources to improve webpage loading speed, performance, and user experience.
+2. Theory
+Website testing and performance optimization are important processes used to ensure that a webpage works properly across different browsers, devices, and screen sizes.
+
+1. Cross-Browser Testing
+
+Cross-browser testing checks whether a webpage works correctly in different web browsers, such as Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari.
+- Checks webpage appearance and functionality.
+- Identifies differences in fonts, layouts, and styles.
+- Ensures links, buttons, and forms work correctly.
+2. Responsive Testing
+
+Responsive testing checks whether a webpage adjusts properly to different screen sizes, such as mobile phones, tablets, and desktops.
+- Checks layout and element alignment.
+- Tests navigation menus and buttons.
+- Ensures images and text fit different screen sizes.
+- Uses Browser Developer Tools to test different viewport sizes.
+3. Image Optimization
+
+Image optimization reduces image file sizes without unnecessarily reducing visual quality.
+- Use compressed image formats such as WebP.
+- Resize images according to their display requirements.
+- Use appropriate image dimensions.
+- Apply lazy loading using the loading="lazy" attribute.
+4. CSS Optimization
+
+CSS optimization improves webpage loading speed by reducing unnecessary styling code.
+- Remove unused CSS rules.
+- Minify CSS files.
+- Avoid unnecessary duplicate styles.
+- Use external stylesheets where appropriate.
+5. Media Resource Optimization
+
+Media optimization improves the loading of audio and video resources.
+- Use suitable audio and video formats.
+- Compress media files.
+- Specify video dimensions.
+- Use video loading techniques such as preload="none" when appropriate.
+6. Performance Testing
+
+Performance testing measures how efficiently a webpage loads and responds.
+
+Tools used:
+- Chrome DevTools: Inspects webpage resources and performance.
+- Lighthouse: Analyzes performance, accessibility, and best practices.
+- Network Panel: Identifies large files and slow-loading resources.
+These testing and optimization techniques help create a fast, responsive, and browser-compatible college event webpage.

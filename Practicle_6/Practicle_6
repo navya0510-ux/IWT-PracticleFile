@@ -1,0 +1,28 @@
+Aim
+To create an online student registration form using HTML5 form elements such as text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons to collect student information.
+Theory
+HTML5 provides various form elements that allow users to enter and submit information through a webpage. Forms are commonly used in online registration portals, login pages, feedback forms, and admission applications.
+
+A student registration portal is designed to collect important information such as student name, email address, password, gender, hobbies, course preferences, and residential address.
+
+HTML5 provides different form elements for collecting information:
+
+1. Text Field: The <input type="text"> element is used to enter basic information such as student name and city.
+
+2. Password Field: The <input type="password"> element is used to enter passwords. The entered characters are hidden for privacy.
+
+3. Radio Buttons: The <input type="radio"> element allows users to select only one option from a group, such as gender.
+
+4. Checkboxes: The <input type="checkbox"> element allows users to select multiple options, such as hobbies and interests.
+
+5. Dropdown List: The <select> and <option> elements are used to display a list of choices, such as courses or departments.
+
+6. Text Area: The <textarea> element is used to enter longer information, such as a residential address.
+
+7. Buttons: The <button> element is used to perform actions such as submitting or resetting the registration form.
+
+8. Email Field: The <input type="email"> element is used to collect email addresses and provides basic email format validation.
+
+The <form> element acts as a container for all form controls. Attributes such as required, placeholder, and maxlength help improve data entry and form validation.
+
+Thus, HTML5 form elements help developers create user-friendly registration portals that collect student information in a structured and organized manner.

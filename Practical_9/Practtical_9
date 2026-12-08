@@ -1,0 +1,22 @@
+1. Aim
+To design and develop a college/student portal webpage using HTML5 and CSS3 with a well-organized navigation menu, 
+structured content sections, buttons, forms, and feedback messages. To apply basic UI/UX principles to make the interface 
+user-friendly, consistent, attractive, and easy to navigate.
+2. Theory
+A student portal is an online platform that allows students to access academic information, course details, announcements,
+ and other college-related services.
+
+The following concepts are used in this experiment:
+1. Navigation Menu: Provides links to different sections of the webpage, helping users navigate easily.
+2. Content Sections: Organize information into separate areas such as Dashboard, Courses, Announcements, and Contact.
+3. Buttons: Allow users to perform actions such as viewing courses, submitting forms, and registering.
+4. Forms: Collect student information such as name, email, and feedback.
+5. Feedback Messages: Display confirmation messages after users submit information.
+6. UI (User Interface): Refers to the visual design and layout of a webpage.
+7. UX (User Experience): Focuses on making the webpage simple, convenient, and easy to use.
+Basic UI/UX Principles:
+- Simple and clear navigation.
+- Consistent colors, fonts, and layouts.
+- Proper spacing and alignment.
+- Readable text and clear headings.
+- Responsive and user-friendly design.

@@ -1,0 +1,22 @@
+1. Aim
+To design and develop an online college course webpage using HTML5 by implementing suitable meta tags, favicon, page title, 
+semantic HTML elements, headings, and basic SEO practices to improve the webpage's structure, accessibility, and search engine visibility.
+2. Theory
+HTML5 provides various elements and features that help developers create structured, user-friendly, and search-engine-friendly webpages.
+
+The following concepts are used in this experiment:
+
+1. Meta Tags: Meta tags provide information about a webpage, such as character encoding, viewport settings, description, and keywords.
+
+2. Page Title: The <title> tag defines the title of the webpage, which appears in the browser tab and helps search engines
+ understand the page.
+
+3. Favicon: A favicon is a small icon displayed beside the webpage title in the browser tab.
+
+4. Semantic Elements: Semantic elements describe the meaning of webpage content. Examples include <header>, <nav>, <main>, <section>,
+ <article>, and <footer>.
+
+5. Headings: HTML provides six heading levels, from <h1> to <h6>, to organize webpage content properly.
+
+6. SEO (Search Engine Optimization): SEO helps improve a webpage's visibility in search engine results. It includes meaningful titles, 
+meta descriptions, proper headings, descriptive links, and meaningful

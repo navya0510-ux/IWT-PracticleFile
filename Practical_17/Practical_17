@@ -1,0 +1,37 @@
+1. Aim
+To design and develop an attractive webpage using HTML5 and CSS3 by applying transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements to create smooth and interactive visual effects.
+2. Theory
+CSS transforms, transitions, and animations are used to make webpage elements visually attractive and interactive without using JavaScript.
+
+1. CSS Transforms
+
+CSS transforms are used to change the position, size, angle, or shape of an element.
+- translate() – Moves an element from one position to another.
+- rotate() – Rotates an element at a particular angle.
+- scale() – Increases or decreases the size of an element.
+- skew() – Slants an element along an axis.
+2. CSS Transitions
+
+CSS transitions create smooth changes between different states of an element, such as when a user moves the mouse over a button or card.
+
+Important properties:
+- transition-property – Specifies the CSS property to change.
+- transition-duration – Defines the time taken for the change.
+- transition-timing-function – Controls the speed of the transition.
+- transition-delay – Specifies when the transition starts.
+3. CSS Keyframe Animations
+
+CSS keyframe animations are used to create movement and visual effects through different stages of an animation.
+
+Important properties:
+- @keyframes – Defines the stages of an animation.
+- animation-name – Specifies the animation name.
+- animation-duration – Defines how long the animation runs.
+- animation-iteration-count – Specifies how many times the animation repeats.
+- animation-delay – Sets a delay before the animation starts.
+4. Applications
+- Images can be enlarged or rotated on hover.
+- Buttons can change color smoothly.
+- Cards can move or scale when selected.
+- Keyframe animations can create continuous movement.
+These CSS techniques improve webpage appearance, interactivity, and user experience.

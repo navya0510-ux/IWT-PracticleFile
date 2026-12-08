@@ -1,0 +1,29 @@
+1. Aim
+To design and develop a webpage using HTML5 and CSS3 pseudo-classes and pseudo-elements. To demonstrate the use of pseudo-classes for 
+ styling elements during different states and pseudo-elements ::before and ::after to insert decorative or functional content without 
+ modifying the HTML structure.
+2. Theory
+CSS pseudo-classes and pseudo-elements are used to apply special styles to HTML elements without adding extra classes or IDs.
+
+1. Pseudo-classes
+
+Pseudo-classes define the special state of an HTML element. They are written using a single colon (:).
+
+Common examples:
+- :hover – Applies styling when the mouse pointer moves over an element.
+- :active – Applies styling when an element is clicked.
+- :focus – Applies styling when an input field is selected.
+- :first-child – Selects the first child element.
+- :last-child – Selects the last child element.
+- :nth-child() – Selects an element based on its position.
+2. Pseudo-elements
+
+Pseudo-elements are used to style specific parts of an element or insert additional content without changing the HTML code.
+ They are written using double colons (::).
+
+Common examples:
+- ::before – Inserts content before an element's actual content.
+- ::after – Inserts content after an element's actual content.
+- ::first-letter – Styles the first letter of a text element.
+- ::first-line – Styles the first line of a paragraph.
+- ::selection – Styles the text selected by the user.

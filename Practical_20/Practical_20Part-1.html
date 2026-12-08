@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> College</title>
+    <style>
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            background-color: #003366;
+            color: white;
+            padding: 15px;
+        }
+        .card-container {
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+        }
+        .card {
+            width: 500px; /* Causes overflow/misalignment on smaller viewports */
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1>Chitkara University</h1>
+        <!-- Broken link & missing closing tag -->
+        <a href="about_us.htm">About Us
+        <a href="#courses">Courses</a>
+    </div>
+
+    <div class="card-container">
+        <div class="card">
+            <img src="campus.jpg"> <!-- Missing alt attribute -->
+            <h3>Computer Science</h3>
+        </div>
+    <!-- Missing closing div for card-container -->
+</body>
+</html>

@@ -1,0 +1,12 @@
+1. Aim
+To design and develop a responsive news portal webpage using HTML5 and CSS3 that works properly on mobile phones, tablets, and desktop screens. To use viewport units, relative units, breakpoints, and media queries to create a flexible and user-friendly layout.
+2. Theory
+Responsive web design is a technique used to make a website adjust automatically to different screen sizes and devices. It ensures that text, images, navigation menus, and other webpage elements display properly on mobiles, tablets, and desktops.
+
+The following concepts are used:
+1. Viewport Units: Units such as vw (viewport width) and vh (viewport height) adjust according to the size of the browser window.
+2. Relative Units: Units such as %, em, and rem help create flexible layouts and text sizes.
+3. Breakpoints: Breakpoints are specific screen widths where the webpage layout changes to suit different devices.
+4. Media Queries: CSS media queries apply different styles depending on screen size and device characteristics.
+5. Flexible Layout: Flexible widths and layouts allow webpage elements to resize automatically.
+6. Responsive Images: Images adjust according to the available screen width using properties such as max-width: 100%.

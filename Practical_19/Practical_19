@@ -1,0 +1,54 @@
+1. Aim
+To design and develop a responsive student portal interface using Bootstrap components such as Navbar, responsive navigation, forms, buttons, cards, and grid system. To create a user-friendly portal that allows students to access information, view announcements, and interact with different sections of the website.
+2. Theory
+Bootstrap is a popular front-end framework used to create responsive and mobile-friendly websites. It provides predefined CSS classes and ready-made components that make website development easier and faster.
+
+1. Bootstrap Navbar
+
+The Navbar is used to create a navigation menu that helps students move between different sections of the portal.
+- .navbar – Creates a navigation bar.
+- .navbar-brand – Displays the website or portal name.
+- .navbar-nav – Creates navigation links.
+- .navbar-toggler – Creates a button to open or close navigation on smaller screens.
+- .navbar-collapse – Controls collapsible navigation content.
+2. Responsive Navigation
+
+Responsive navigation automatically adjusts according to the screen size. On smaller devices, navigation links can be displayed inside a collapsible menu.
+
+3. Bootstrap Forms
+
+Forms are used to collect student information, such as name, email, roll number, and course details.
+- .form-control – Styles input fields.
+- .form-label – Styles form labels.
+- .form-select – Creates dropdown menus.
+- .form-check – Creates checkboxes and radio buttons.
+4. Bootstrap Buttons
+
+Buttons are used to perform actions such as submitting forms, logging in, and viewing details.
+
+Examples:
+- .btn
+- .btn-primary
+- .btn-success
+- .btn-danger
+5. Bootstrap Cards
+
+Cards are used to display student information, announcements, courses, and other portal content in an organized format.
+
+Important classes:
+- .card – Creates a card container.
+- .card-body – Defines the card content area.
+- .card-title – Adds a card heading.
+- .card-text – Displays card information.
+6. Bootstrap Grid System
+
+The Bootstrap Grid System arranges webpage content into rows and columns. It uses a 12-column layout to create responsive sections.
+- .container – Creates a responsive content area.
+- .row – Creates a horizontal row.
+- .col-md-6 – Occupies half the row on medium and larger screens.
+- .col-lg-4 – Occupies one-third of the row on large and larger screens.
+7. Responsive Design
+
+Bootstrap provides breakpoints and responsive classes to ensure that the student portal works properly on mobile phones, tablets, and desktop computers.
+
+These Bootstrap components help create an attractive, organized, responsive, and user-friendly student portal.

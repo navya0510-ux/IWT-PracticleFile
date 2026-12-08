@@ -1,0 +1,12 @@
+Aim
+To design a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+Theory
+Semantic HTML5 elements are meaningful HTML tags that describe the purpose and structure of different parts of a webpage. They make websites easier to understand, maintain, and organize.
+
+The important semantic HTML5 elements are:
+1. <header>: Defines the top section of a webpage, usually containing the department name, logo, or heading.
+2. <nav>: Defines the navigation section containing links to different pages.
+3. <section>: Groups related content into different sections.
+4. <article>: Contains independent content such as news, announcements, or articles.
+5. <aside>: Contains additional information such as notices, announcements, or useful links.
+6. <footer>: Defines the bottom section of a webpage, usually containing copyright and contact information.

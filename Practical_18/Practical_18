@@ -1,0 +1,40 @@
+1. Aim
+To design and develop a responsive webpage layout using the Bootstrap Grid System and Utility Classes. To arrange webpage content into rows and columns and apply spacing, alignment, colors, and other styling properties to create a flexible layout that adjusts to different screen sizes.
+2. Theory
+Bootstrap is a popular CSS framework used to develop responsive and mobile-friendly websites quickly. It provides ready-made classes and components that make webpage designing easier.
+
+1. Bootstrap Grid System
+
+The Bootstrap Grid System is used to divide a webpage into rows and columns. It is based on a 12-column layout that helps arrange content properly across different screen sizes.
+
+Important classes:
+- .container – Creates a responsive fixed-width container.
+- .container-fluid – Creates a full-width container.
+- .row – Creates a horizontal row for columns.
+- .col – Creates flexible columns.
+- .col-md-6 – Occupies 6 columns on medium and larger screens.
+- .col-lg-4 – Occupies 4 columns on large and larger screens.
+2. Bootstrap Utility Classes
+
+Utility classes are predefined Bootstrap classes used to apply styling directly to HTML elements without writing additional CSS.
+
+Common utility classes:
+- .m-3 – Adds margin.
+- .p-3 – Adds padding.
+- .text-center – Aligns text to the center.
+- .text-primary – Applies primary text color.
+- .bg-light – Applies a light background color.
+- .d-flex – Enables Flexbox layout.
+- .justify-content-center – Centers content horizontally.
+- .align-items-center – Aligns items vertically.
+3. Responsive Design
+
+Bootstrap uses responsive breakpoints to adjust webpage layouts according to different screen sizes, such as mobile phones, tablets, and desktops.
+
+4. Advantages of Bootstrap
+- Makes webpage development faster and easier.
+- Provides a responsive grid layout.
+- Reduces the need for writing custom CSS.
+- Maintains consistent design across devices.
+- Provides reusable styling classes.
+Bootstrap Grid System and Utility Classes help create organized, attractive, and responsive webpage layouts.

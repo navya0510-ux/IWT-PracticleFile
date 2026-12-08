@@ -1,0 +1,26 @@
+1. Aim
+To design and develop a responsive food menu or product catalogue using HTML5 and CSS3 Flexbox. To demonstrate alignment, spacing, direction, wrapping, and sizing properties to create an attractive and flexible webpage that adjusts to different screen sizes.
+2. Theory
+CSS Flexbox (Flexible Box Layout) is a CSS layout model used to arrange webpage elements in rows or columns. It makes it easier to align, distribute, and organize items within a container.
+
+The following Flexbox properties are used in this experiment:
+
+1. display: flex: Defines a flex container and arranges its child elements in a flexible layout.
+
+2. flex-direction: Defines the direction of flex items. It can be row, column, row-reverse, or column-reverse.
+
+3. justify-content: Controls the alignment of items along the main axis. Examples include center, space-between, and space-around.
+
+4. align-items: Aligns flex items along the cross axis using values such as center, flex-start, and flex-end.
+
+5. flex-wrap: Controls whether items remain in one line or move to the next line when space is insufficient.
+
+6. gap: Defines the spacing between flex items.
+
+7. flex-grow: Allows an item to occupy available extra space inside a flex container.
+
+8. flex-basis: Defines the initial size of a flex item before remaining space is distributed.
+
+9. Responsive Design: Uses media queries and flexible layouts to make webpages adjust automatically to mobile phones, tablets, and desktop screens.
+
+These properties help create responsive, organized, and user-friendly food menus and product catalogues.

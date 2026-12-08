@@ -1,0 +1,193 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+    background: #123c78 !important;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffd166 !important;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #174ea6, #3986dc);
+    padding: 90px 20px !important;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.hero .btn {
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* Section Styling */
+section {
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+section h2 {
+    color: #174ea6;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+section p {
+    font-size: 16px;
+}
+
+/* Course Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card-title {
+    color: #174ea6;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card-body {
+    padding: 30px 20px;
+}
+
+.card .btn {
+    border-radius: 20px;
+    padding: 9px 20px;
+}
+
+/* Contact Form */
+.contact-form {
+    max-width: 550px;
+    width: 100%;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.form-label {
+    font-weight: bold;
+    color: #174ea6;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+}
+
+.form-control:focus {
+    border-color: #174ea6;
+    box-shadow: 0 0 5px rgba(23,78,166,0.3);
+}
+
+.contact-form button {
+    padding: 10px 25px;
+    border-radius: 20px;
+}
+
+/* Keyboard Focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #ffbf47;
+    outline-offset: 3px;
+}
+
+/* Footer */
+footer {
+    background-color: #123c78;
+    font-size: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 55px 15px !important;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .navbar-brand {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero .btn {
+        font-size: 14px;
+    }
+
+    .card-body {
+        padding: 22px 15px;
+    }
+}
